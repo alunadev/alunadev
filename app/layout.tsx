@@ -7,7 +7,7 @@ import { LoadingScreen } from "@/app/components/loading-screen";
 import { CustomCursor } from "@/app/components/custom-cursor";
 import { ThemeToggle } from "@/app/components/theme-toggle";
 import { socialLinks } from "@/lib/portfolio-data";
-import { SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const gelasio = Gelasio({
@@ -30,24 +30,22 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Adrián Luna Díaz — AI-first Senior Product Manager",
-  description:
-    "AI-first Senior Product Manager and Product Builder turning product context into digital products, internal tools, code, and shipped outcomes.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Adrián Luna Díaz — AI-first Senior Product Manager",
-    description:
-      "Portfolio of Adrián Luna Díaz, Senior PM at LALIGA. Product Builder, AI-first, data-driven.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     type: "website",
     url: "/",
     images: [
       {
-        url: "/images/Foto-adri-santan.jpg",
-        width: 1066,
-        height: 1600,
-        alt: "Adrián Luna Díaz",
+        url: "/images/og-portfolio.png",
+        width: 1200,
+        height: 627,
+        alt: "Adrián Luna Díaz, Product Builder",
       },
     ],
   },
@@ -59,12 +57,11 @@ const personJsonLd = {
   name: "Adrián Luna Díaz",
   url: SITE_URL,
   image: `${SITE_URL}/images/Foto-adri-santan.jpg`,
-  jobTitle: "Senior Product Manager",
-  description:
-    "AI-first Senior Product Manager and Product Builder turning product context into digital products, internal tools, code, and shipped outcomes.",
+  jobTitle: "AI Product Manager",
+  description: SITE_DESCRIPTION,
   worksFor: {
     "@type": "Organization",
-    name: "LALIGA",
+    name: "IndesIA",
   },
   address: {
     "@type": "PostalAddress",

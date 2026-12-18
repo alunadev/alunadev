@@ -1,22 +1,18 @@
 // Hero V2 — all-in-one: identity (V1 hero) + "Who I am" block (Fable one-shot)
 // Left: serif name, positioning, location + socials, expertise pills.
 // Right: photo with B&W→color hover (.hero-photo in globals.css).
-// Bottom: facts grid (includes "Currently @ LALIGA").
+// Bottom: facts grid (includes the current role).
 // Desktop: section is pinned (sticky top-0) so the next section slides over it.
 
 import { MapPin } from "lucide-react";
 import { MailIcon, XIcon, LinkedInIcon, GitHubIcon } from "@/app/components/icons";
 
-const CAREER_START_YEAR = 2014;
-
 export function HeroSection() {
-  const experienceYears = new Date().getFullYear() - CAREER_START_YEAR;
-
   const FACTS: Array<{ label: string; value: string; logo?: string }> = [
-    { label: "Currently", value: "Senior PM @ LALIGA", logo: "/images/logo-laliga.png" },
-    { label: "Experience", value: `${experienceYears} years` },
+    { label: "Currently", value: "AI Product Manager @ IndesIA" },
+    { label: "Experience", value: "10 years" },
     { label: "Background", value: "Industrial Engineering" },
-    { label: "Building", value: "ald-os · Cuatro Jugadores · AdOS · Pulse" },
+    { label: "Building", value: "ald-os · Cuatro Jugadores · Pulse" },
   ];
 
   return (
@@ -40,10 +36,10 @@ export function HeroSection() {
 
             {/* Positioning */}
             <p className="text-primary font-sans text-[1rem] md:text-[1.125rem] lg:text-[1.25rem] font-normal leading-relaxed tracking-[0.0125rem] max-w-[34rem]">
-              AI-first Senior Product Manager &amp;{" "}
-              <span className="text-button-primary">Product Builder</span> turning
-              product context into digital products, internal tools, code and
-              shipped outcomes.
+              I&apos;m a{" "}
+              <span className="text-button-primary">Product Builder</span>. I stay
+              close to the problem, define the scope, and build it with AI agents
+              like Claude Code. AI makes me faster, but I own what gets shipped.
             </p>
 
             {/* Contact row */}

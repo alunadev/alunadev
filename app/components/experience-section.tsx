@@ -15,9 +15,9 @@ import { SectionLabel } from "@/app/components/section-label";
 import { ExternalLinkIcon } from "@/app/components/icons";
 
 const GROUPS: Array<{ key: ProjectGroup; title: string; note: string }> = [
-  { key: "laliga", title: "LALIGA", note: "2021 — Now" },
+  { key: "laliga", title: "LALIGA", note: "2021 — 2026" },
   { key: "independent", title: "Side projects", note: "2021 — Now" },
-  { key: "earlier", title: "Earlier", note: "2020 — 2021" },
+  { key: "earlier", title: "Earlier", note: "2014 — 2022" },
 ];
 
 type Props = {

@@ -76,27 +76,15 @@ Each link is an `<a>` tag in the contact row. Edit `href` for the URL.
 
 ---
 
-### Current role card
+### Current role and positioning
 
-```tsx
-<span ...>Senior Product Manager</span>
-<span ...>@ LALIGA</span>
-```
-
-The description paragraph below it:
-```tsx
-<p ...>
-  Leading the Official Products portfolio at LALIGA as Senior
-  Product Manager, where I shape the product vision, align key
-  stakeholders, and prioritize initiatives that enhance the
-  experience of millions of fans.
-</p>
-```
-
-**Current role:** `Senior Product Manager @ LALIGA`
-**Current description:** `Leading the Official Products portfolio at LALIGA as Senior Product Manager, where I shape the product vision, align key stakeholders, and prioritize initiatives that enhance the experience of millions of fans.`
-
-The LALIGA logo is set via `<img src="/images/logo-laliga.png" />`.
+- Hero sentence and facts row (`Currently`, `Experience`, `Building`):
+  `app/components/hero-section.tsx`, `FACTS` array.
+- Page title, description, share preview and the markdown homepage:
+  `SITE_TITLE` and `SITE_DESCRIPTION` in `lib/site.ts`.
+- Job title and employer for search engines: `personJsonLd` in `app/layout.tsx`.
+- Share image (1200x627): `public/images/og-portfolio.png`.
+- Also update by hand: `public/llms.txt` and `README.md`.
 
 ---
 
@@ -151,7 +139,7 @@ Both variants (hero and nav) have a CV download button. Both point to the same f
 <a href="/cv/adrian-luna-diaz.pdf" download>
 ```
 
-**Current file:** `public/cv/adrian-luna-diaz.pdf`
+**Current file:** `public/cv/adrian-luna-diaz.pdf`. Generated from the CV markdown in ald-system with `scripts/cv-md-to-pdf.py`; never edit the PDF by hand. Public version: no phone number.
 
 To update the CV: replace the PDF at that path (keep the same filename), or change the `href` in both `<a>` tags if you rename the file.
 

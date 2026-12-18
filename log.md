@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-18 — Role change to IndesIA, new positioning and share image
+- model: claude-opus-5-5
+- status: done (approved by Adrian, merged to main)
+- issue: the site still showed the previous role and some outdated figures and dates.
+- done: current role, LALIGA dates, hero sentence, footer line, metadata, JSON-LD, llms.txt and README updated. New 1200x627 share image. Ad inventory tool card uses Adrian's approved sentence. Figures and dates checked against the verified profile. CV PDF replaced with one generated from the CV markdown in ald-system.
+- next: IndesIA has no project card yet.
+
 ## 2026-08-25 (3) — Commit+deploy is-agentic fixes, markdown negotiation, llms.txt
 - model: claude-sonnet-5
 - status: done (committed + pushed to main; deploy verification in progress via ScheduleWakeup)

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAllProjects } from "@/lib/content";
 import { getAllArticles } from "@/lib/articles";
 import { socialLinks } from "@/lib/portfolio-data";
-import { SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 
 // acceptmarkdown.com content negotiation for the homepage: an `Accept:
 // text/markdown` request gets a markdown rendition of the same content
@@ -35,7 +35,7 @@ function buildHomepageMarkdown(): string {
 
   return `# Adrián Luna Díaz
 
-> AI-first Senior Product Manager and Product Builder turning product context into digital products, internal tools, code, and shipped outcomes. Based in Madrid, Spain.
+> ${SITE_DESCRIPTION} Based in Madrid, Spain.
 
 ## Experience
 
