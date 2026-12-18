@@ -4,7 +4,7 @@ import matter from "gray-matter";
 
 export type CaseStudyStatus = "available" | "not-ready" | false;
 
-export type ProjectGroup = "laliga" | "independent" | "earlier";
+export type ProjectGroup = "indesia" | "laliga" | "independent" | "earlier";
 
 export type Project = {
   slug: string;
