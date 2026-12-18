@@ -1,15 +1,14 @@
 Hey, I'm Adrian.
 
-Senior PM and Product Builder. I define product direction and build with 
-AI agents, from internal tools and agent infrastructure to shipped products.
+Product Builder and AI Product Manager at IndesIA. I stay close to the 
+problem, define the scope, and build it with AI agents like Claude Code.
 
-Currently leading the Official Products portfolio at LALIGA.
+Previously Senior PM at LALIGA.
 
 ## What I've built
 
-**AdOS**: LALIGA's internal operating system for digital ad inventory. 
-Handles capacity planning, proposals, sponsors and packages for the product 
-and commercial teams. Auth and security included.
+**Ad inventory tool**: Internal tool I designed and built at LALIGA for ad 
+inventory and commercial proposals, including a read-only AI assistant.
 
 **ald-os**: My personal AI PM operating system for Claude Code and Codex. 
 The public part is ald-skills — 50+ reusable skills covering product, 
@@ -26,4 +25,4 @@ maintain tracking plans directly alongside product screens.
 **[Cuatro Jugadores](https://www.cuatrojugadoresdepadel.com)**: Weekly padel 
 newsletter about technique and tactics.
 
-**Cue**: A native macOS teleprompter I built with Electron for personal use.
+**Cue**: A macOS teleprompter I built with Electron for personal use.

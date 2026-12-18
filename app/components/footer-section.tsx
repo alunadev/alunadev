@@ -26,7 +26,7 @@ export function FooterSection() {
             <div className="flex flex-col gap-3">
               <p className={SECTION_LABEL_TEXT_CLASS}>Find me</p>
               <p className="font-sans text-[0.75rem] font-normal text-subtle leading-4">
-              Looking for a product-led team where great work moves the needle, ready to ship.
+              Working out how to build products with AI, or just want to talk about padel? Write to me.
               </p>
               <a
                 href="mailto:lunadiazadrian@gmail.com"
