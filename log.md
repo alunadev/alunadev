@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-12-18 (2) — IndesIA block in Experience
+- model: claude-opus-5-5
+- status: done
+- issue: IndesIA only appeared in the hero facts row, not in Experience.
+- done: new `indesia` group and `content/case-studies/00-indesia.mdx`, with Adrian's role and scope as he confirmed them. CV updated with the same. Logo is the official 32px site icon.
+- next: replace the logo with a larger official file.
+
 ## 2026-12-18 — Role change to IndesIA, new positioning and share image
 - model: claude-opus-5-5
 - status: done (approved by Adrian, merged to main)

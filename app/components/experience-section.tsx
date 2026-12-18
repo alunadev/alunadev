@@ -1,7 +1,7 @@
 "use client";
 
 // Experience V2 — grouped project list in the V1 card language.
-// Groups: LALIGA umbrella → independent builds → earlier work.
+// Groups: IndesIA (current) → LALIGA umbrella → independent builds → earlier work.
 // Rows are soft cards (same shell as the footer social cards); on desktop with
 // a fine pointer, a floating mockup preview follows the cursor over each card.
 // Row target priority: case study page → external website → static card.
@@ -15,6 +15,7 @@ import { SectionLabel } from "@/app/components/section-label";
 import { ExternalLinkIcon } from "@/app/components/icons";
 
 const GROUPS: Array<{ key: ProjectGroup; title: string; note: string }> = [
+  { key: "indesia", title: "IndesIA", note: "2026 — Now" },
   { key: "laliga", title: "LALIGA", note: "2021 — 2026" },
   { key: "independent", title: "Side projects", note: "2021 — Now" },
   { key: "earlier", title: "Earlier", note: "2014 — 2022" },
